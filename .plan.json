@@ -1,0 +1,400 @@
+{
+  "version": 1,
+  "language": "de",
+  "understanding": {
+    "summary": "Neue Mitglieder füllen den Aufnahmeantrag des Vereins Grün-Weiß Süd online ohne Login aus, mit allen Angaben des Papierformulars: Person, Adresse, Kontakt, gewünschte Abteilungen (Mehrfachauswahl aus 14), Mitgliedsart, Beitragszahlung mit Bankdaten und SEPA-Mandat im wörtlichen Wortlaut, Erziehungsberechtigter bei Jugendlichen, Sportangaben, Notfallkontakt, Einverständnisse und Unterschrift mit dem Finger. Die Vereinsmitarbeiter sehen die eingegangenen Anträge in der Übersicht und der Liste und prüfen sie dort.",
+    "outside_users": [
+      {
+        "who": "Neue Mitglieder (Antragsteller, bei Jugendlichen die Erziehungsberechtigten)",
+        "does": "füllen den Aufnahmeantrag online aus und unterschreiben mit dem Finger"
+      }
+    ],
+    "roles": [
+      "Vereinsverwaltung",
+      "Mitgliederbetreuung"
+    ],
+    "main_tasks": [
+      "Eingegangene Aufnahmeanträge prüfen",
+      "Anträge durchsuchen und filtern",
+      "Anträge exportieren"
+    ],
+    "platform_roles": [
+      {
+        "persona": "Vereinsverwaltung",
+        "role": "administrator",
+        "apps": [
+          "aufnahmeantrag"
+        ]
+      },
+      {
+        "persona": "Mitgliederbetreuung",
+        "role": "datenverarbeitung",
+        "apps": [
+          "aufnahmeantrag"
+        ]
+      }
+    ],
+    "wish_kind": "plain",
+    "wish_signals": []
+  },
+  "flows": [],
+  "public_pages": [
+    {
+      "slug": "aufnahmeantrag",
+      "purpose": "Neue Mitglieder füllen den Aufnahmeantrag online aus, mit allen Angaben des Papierformulars. Das SEPA-Feld trägt den vorgegebenen Wortlaut. Name und Telefon des Erziehungsberechtigten werden nur bei der Mitgliedsart Jugendlicher abgefragt, die Passnummer nur bei vorhandenem Spielerpass. Am Ende unterschreiben sie mit dem Finger.",
+      "designed": true,
+      "publish": true,
+      "lists": [],
+      "creates": [
+        {
+          "entity": "aufnahmeantrag",
+          "fields": {
+            "anrede": "user",
+            "titel": "user",
+            "vorname": "user",
+            "nachname": "user",
+            "geburtsname": "user",
+            "geburtsdatum": "user",
+            "geburtsort": "user",
+            "staatsangehoerigkeit": "user",
+            "beruf": "user",
+            "strasse": "user",
+            "hausnummer": "user",
+            "adresszusatz": "user",
+            "plz": "user",
+            "ort": "user",
+            "ortsteil": "user",
+            "telefon_privat": "user",
+            "telefon_mobil": "user",
+            "email": "user",
+            "mitgliedsart": "user",
+            "eintrittsdatum": "user",
+            "abteilungen": "user",
+            "fruehere_mitgliedschaften": "user",
+            "beitragszahlung": "user",
+            "kontoinhaber": "user",
+            "iban": "user",
+            "bic": "user",
+            "bankname": "user",
+            "sepa_mandat": "user",
+            "erziehungsberechtigter_name": "user",
+            "erziehungsberechtigter_telefon": "user",
+            "spielerpass_vorhanden": "user",
+            "passnummer": "user",
+            "aerztliche_bedenken": "user",
+            "kleidergroesse": "user",
+            "notfall_name": "user",
+            "notfall_telefon": "user",
+            "einverstaendnis_fotos": "user",
+            "einverstaendnis_datenschutz": "user",
+            "einverstaendnis_satzung": "user",
+            "erfahren_ueber": "user",
+            "bemerkungen": "user",
+            "unterschrift": "user"
+          },
+          "fixed": {},
+          "multiple": false,
+          "show_when": [
+            {
+              "field": "erziehungsberechtigter_name",
+              "when": "mitgliedsart",
+              "values": [
+                "jugendlicher"
+              ],
+              "op": "in",
+              "unheld": ""
+            },
+            {
+              "field": "erziehungsberechtigter_telefon",
+              "when": "mitgliedsart",
+              "values": [
+                "jugendlicher"
+              ],
+              "op": "in",
+              "unheld": ""
+            },
+            {
+              "field": "passnummer",
+              "when": "spielerpass_vorhanden",
+              "values": [
+                "true"
+              ],
+              "op": "in",
+              "unheld": ""
+            }
+          ],
+          "previews": [],
+          "derived": []
+        }
+      ],
+      "visitor_fields": [],
+      "page_sets": [],
+      "record_key": {},
+      "editable": {},
+      "edit_own": false,
+      "link_param": null,
+      "door_per_record": null,
+      "vote": null,
+      "entry": {
+        "entity": "aufnahmeantrag",
+        "fields": [
+          {
+            "key": "anrede",
+            "required": true
+          },
+          {
+            "key": "titel",
+            "required": false
+          },
+          {
+            "key": "vorname",
+            "required": true
+          },
+          {
+            "key": "nachname",
+            "required": true
+          },
+          {
+            "key": "geburtsname",
+            "required": false
+          },
+          {
+            "key": "geburtsdatum",
+            "required": true
+          },
+          {
+            "key": "geburtsort",
+            "required": false
+          },
+          {
+            "key": "staatsangehoerigkeit",
+            "required": false
+          },
+          {
+            "key": "beruf",
+            "required": false
+          },
+          {
+            "key": "strasse",
+            "required": true
+          },
+          {
+            "key": "hausnummer",
+            "required": true
+          },
+          {
+            "key": "adresszusatz",
+            "required": false
+          },
+          {
+            "key": "plz",
+            "required": true
+          },
+          {
+            "key": "ort",
+            "required": true
+          },
+          {
+            "key": "ortsteil",
+            "required": false
+          },
+          {
+            "key": "telefon_privat",
+            "required": false
+          },
+          {
+            "key": "telefon_mobil",
+            "required": false
+          },
+          {
+            "key": "email",
+            "required": true
+          },
+          {
+            "key": "mitgliedsart",
+            "required": true
+          },
+          {
+            "key": "eintrittsdatum",
+            "required": true
+          },
+          {
+            "key": "abteilungen",
+            "required": false
+          },
+          {
+            "key": "fruehere_mitgliedschaften",
+            "required": false
+          },
+          {
+            "key": "beitragszahlung",
+            "required": true
+          },
+          {
+            "key": "kontoinhaber",
+            "required": true
+          },
+          {
+            "key": "iban",
+            "required": true
+          },
+          {
+            "key": "bic",
+            "required": false
+          },
+          {
+            "key": "bankname",
+            "required": false
+          },
+          {
+            "key": "sepa_mandat",
+            "required": true
+          },
+          {
+            "key": "erziehungsberechtigter_name",
+            "required": false,
+            "when": {
+              "field": "mitgliedsart",
+              "values": [
+                "jugendlicher"
+              ],
+              "op": "in"
+            }
+          },
+          {
+            "key": "erziehungsberechtigter_telefon",
+            "required": false,
+            "when": {
+              "field": "mitgliedsart",
+              "values": [
+                "jugendlicher"
+              ],
+              "op": "in"
+            }
+          },
+          {
+            "key": "spielerpass_vorhanden",
+            "required": false
+          },
+          {
+            "key": "passnummer",
+            "required": false,
+            "when": {
+              "field": "spielerpass_vorhanden",
+              "values": [
+                "true"
+              ],
+              "op": "in"
+            }
+          },
+          {
+            "key": "aerztliche_bedenken",
+            "required": false
+          },
+          {
+            "key": "kleidergroesse",
+            "required": false
+          },
+          {
+            "key": "notfall_name",
+            "required": true
+          },
+          {
+            "key": "notfall_telefon",
+            "required": true
+          },
+          {
+            "key": "einverstaendnis_fotos",
+            "required": false
+          },
+          {
+            "key": "einverstaendnis_datenschutz",
+            "required": true
+          },
+          {
+            "key": "einverstaendnis_satzung",
+            "required": true
+          },
+          {
+            "key": "erfahren_ueber",
+            "required": false
+          },
+          {
+            "key": "bemerkungen",
+            "required": false
+          },
+          {
+            "key": "unterschrift",
+            "required": true
+          }
+        ],
+        "linkRef": null,
+        "shownRef": null,
+        "subject": null,
+        "keyField": null,
+        "deviceFields": [],
+        "entries": null,
+        "reads": {},
+        "unheld": [],
+        "systemFields": [],
+        "multiRef": null,
+        "parent": null,
+        "children": null,
+        "previews": [],
+        "overview": null,
+        "customBlocks": [
+          {
+            "id": "unterschrift_feld",
+            "kind": "input",
+            "binds": "aufnahmeantrag.unterschrift",
+            "fields": [],
+            "uses": [],
+            "place": "after"
+          }
+        ],
+        "choices": []
+      },
+      "brief": "# Public page `aufnahmeantrag`\nNeue Mitglieder füllen den Aufnahmeantrag online aus, mit allen Angaben des Papierformulars. Das SEPA-Feld trägt den vorgegebenen Wortlaut. Name und Telefon des Erziehungsberechtigten werden nur bei der Mitgliedsart Jugendlicher abgefragt, die Passnummer nur bei vorhandenem Spielerpass. Am Ende unterschreiben sie mit dem Finger.\n\n## Creates (declare exactly these in the surface)\n- `aufnahmeantrag`: visitor fields `anrede`, `titel`, `vorname`, `nachname`, `geburtsname`, `geburtsdatum`, `geburtsort`, `staatsangehoerigkeit`, `beruf`, `strasse`, `hausnummer`, `adresszusatz`, `plz`, `ort`, `ortsteil`, `telefon_privat`, `telefon_mobil`, `email`, `mitgliedsart`, `eintrittsdatum`, `abteilungen`, `fruehere_mitgliedschaften`, `beitragszahlung`, `kontoinhaber`, `iban`, `bic`, `bankname`, `sepa_mandat`, `erziehungsberechtigter_name`, `erziehungsberechtigter_telefon`, `spielerpass_vorhanden`, `passnummer`, `aerztliche_bedenken`, `kleidergroesse`, `notfall_name`, `notfall_telefon`, `einverstaendnis_fotos`, `einverstaendnis_datenschutz`, `einverstaendnis_satzung`, `erfahren_ueber`, `bemerkungen`, `unterschrift`\n\n## Availability — mechanical, write nothing for it\nA picker (`useRecordSearch`) never offers a record another record already takes (a booked slot) — the layer leaves it out. To SHOW booked periods, call `useOccupancy(port, '<entity>')` and hand `blocked` to AvailabilityRangePicker; the integration gives the page exactly that read (dates or the reference, never who booked). Never declare a list of bookings with names or contacts to work availability out yourself.\n\nPublish: never from here — every page starts as a draft; the owner publishes it under Verwaltung → Öffentliche Seiten after the build (the plan wishes it published)\n"
+    }
+  ],
+  "tools": [
+    {
+      "id": "aufnahmeantrag-einwilligung-pruefen",
+      "purpose": "Leert die E-Mail in aufnahmeantrag, wenn „Ich habe die Datenschutzerklärung gelesen und bin mit der Verarbeitung meiner Daten einverstanden“ nicht gesetzt ist (Datenschutz)"
+    }
+  ],
+  "covered_by_platform": [
+    {
+      "wish": "Anträge durchsehen, suchen und filtern",
+      "feature": "search_filter"
+    },
+    {
+      "wish": "Alle Anträge als Liste bzw. Tabelle ansehen",
+      "feature": "list_page"
+    },
+    {
+      "wish": "Anträge als Tabelle exportieren",
+      "feature": "csv_json_export"
+    },
+    {
+      "wish": "Anträge nachträglich korrigieren",
+      "feature": "record_form"
+    }
+  ],
+  "ownership": {},
+  "dashboard": {
+    "focus": [
+      "Neueste eingegangene Aufnahmeanträge",
+      "Anzahl Anträge nach Mitgliedsart",
+      "Anträge nach gewünschter Abteilung",
+      "Anträge mit ärztlichen Bedenken",
+      "Anträge von Jugendlichen mit Erziehungsberechtigten"
+    ],
+    "hints": [
+      "Der Antrag selbst wird über die öffentliche Seite gestellt, die Verwaltung prüft in der Übersicht."
+    ],
+    "views": [],
+    "writes": [],
+    "wishes": []
+  }
+}

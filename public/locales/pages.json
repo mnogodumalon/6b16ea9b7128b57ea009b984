@@ -1,0 +1,31 @@
+{
+  "pages": {
+    "en": {
+      "Abteilung": "Department",
+      "Abteilungen": "Departments",
+      "Antragslink teilen": "Share application link",
+      "Anträge ansehen": "View applications",
+      "Anträge nach Mitgliedsart": "Applications by membership type",
+      "Anträge nach Wunsch-Abteilung": "Applications by preferred department",
+      "Eingang": "Received",
+      "Eingegangene Anträge": "Received applications",
+      "Erziehungsberechtigte/r": "Parent/guardian",
+      "Hinweise": "Notes",
+      "Jugendliche": "Youth",
+      "Keine Anträge für diese Auswahl.": "No applications for this selection.",
+      "Mitgliedsart": "Membership type",
+      "Name, E-Mail oder Ort suchen …": "Search name, email or city …",
+      "Neu (7 Tage)": "New (7 days)",
+      "Neu eingegangen: {0} — bitte prüfen.": "New application received: {0} — please review.",
+      "Noch ist kein Aufnahmeantrag eingegangen — teile den Antragslink mit neuen Mitgliedern.": "No membership application has been received yet — share the application link with new members.",
+      "Noch keine Anträge — der Antragslink wartet auf neue Mitglieder.": "No applications yet — the application link is waiting for new members.",
+      "Ohne SEPA-Mandat": "No SEPA mandate",
+      "Ort": "City",
+      "QR-Code zum Aufnahmeantrag": "QR code for membership application",
+      "Zuletzt eingegangen: {0}.": "Last received: {0}.",
+      "haben ärztliche Bedenken angegeben — bitte vor der Aufnahme prüfen.": "reported medical concerns — please review before admission.",
+      "Ärztliche Bedenken": "Medical concerns"
+    }
+  },
+  "v": 1
+}

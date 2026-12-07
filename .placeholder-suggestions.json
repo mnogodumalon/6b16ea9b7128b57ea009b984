@@ -1,0 +1,32 @@
+{
+  "AufnahmeantragDialog.tsx": {
+    "titel": "z. B. Dr.",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "geburtsname": "z. B. Schmidt",
+    "geburtsdatum": "Wann ist der Geburtstag?",
+    "geburtsort": "z. B. Leipzig",
+    "staatsangehoerigkeit": "z. B. deutsch",
+    "beruf": "z. B. Lehrerin",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 12a",
+    "adresszusatz": "z. B. Hinterhaus",
+    "plz": "z. B. 04109",
+    "ort": "z. B. Leipzig",
+    "ortsteil": "z. B. Südvorstadt",
+    "email": "z. B. anna@beispiel.de",
+    "eintrittsdatum": "Wann ist der Eintritt?",
+    "fruehere_mitgliedschaften": "Frühere Vereine, einer pro Zeile",
+    "kontoinhaber": "z. B. Anna Müller",
+    "iban": "z. B. DE89 3704 0044 0532 0130 00",
+    "bic": "z. B. COBADEFFXXX",
+    "bankname": "z. B. Sparkasse Leipzig",
+    "erziehungsberechtigter_name": "z. B. Peter Müller",
+    "passnummer": "z. B. 123456",
+    "aerztliche_bedenken": "Gesundheitliche Hinweise eintragen",
+    "kleidergroesse": "z. B. M, L, XL",
+    "notfall_name": "z. B. Peter Müller",
+    "erfahren_ueber": "z. B. Webseite, Zeitung",
+    "bemerkungen": "Weitere Hinweise eintragen"
+  }
+}

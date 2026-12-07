@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Aufnahmeantrag": {
+      "placeholders_set": 28,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da reine Stammdaten ohne numerische Berechnung."
+    }
+  }
+}
